@@ -47,6 +47,7 @@ function onMenuSelect(item: TopBarMenuItem) {
 
 <style scoped>
 .page {
+  container-type: inline-size;
   max-width: 720px;
   margin: 0 auto;
   padding: 32px 24px 64px;
@@ -64,7 +65,7 @@ function onMenuSelect(item: TopBarMenuItem) {
   color: var(--color-text-secondary);
 }
 
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .page {
     padding: 20px 12px 40px;
   }

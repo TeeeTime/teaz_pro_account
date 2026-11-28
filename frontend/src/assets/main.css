@@ -65,6 +65,7 @@ button.btn--danger .icon {
 }
 
 .panel {
+  container-type: inline-size;
   padding: 20px;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -96,7 +97,7 @@ button.btn--danger .icon {
   color: var(--color-status-critical);
 }
 
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .panel {
     padding: 16px;
   }
