@@ -76,7 +76,7 @@ const result = computed(() => {
       </li>
     </ul>
 
-    <p v-if="result" class="message" :class="{ 'message--error': result.failed }" role="status">{{ result.text }}</p>
+    <p v-if="result" class="notice" :class="{ 'notice--error': result.failed }" role="status">{{ result.text }}</p>
   </section>
 </template>
 

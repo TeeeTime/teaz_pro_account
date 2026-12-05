@@ -55,7 +55,7 @@ async function disconnect() {
       </button>
     </div>
 
-    <p v-if="outcome" class="message" :class="{ 'message--error': outcome.failed }" role="status">{{ outcome.text }}</p>
+    <p v-if="outcome" class="notice" :class="{ 'notice--error': outcome.failed }" role="status">{{ outcome.text }}</p>
   </section>
 </template>
 

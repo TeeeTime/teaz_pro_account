@@ -77,7 +77,7 @@ function save(picture: Blob) {
         </button>
       </div>
     </div>
-    <p v-if="error" class="message message--error" role="alert">{{ error }}</p>
+    <p v-if="error" class="notice notice--error" role="alert">{{ error }}</p>
 
     <input ref="fileInput" class="picture__input" type="file" accept="image/*" aria-label="Choose a picture" @change="onFileChosen" />
     <CropDialog v-if="toCrop" :image="toCrop" @save="save" @cancel="toCrop = null" />
